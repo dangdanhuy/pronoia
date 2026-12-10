@@ -6,7 +6,7 @@ Built in Swift and SwiftUI, with any of 10 LLM backends (cloud APIs, local model
 
 > **About this repository.** Pronoia is a private project. This repository shows it through a demo, screenshots and a working slice of its core: question detection, the LLM clients and fallback, document search, echo handling, the Core ML training pipeline and the eval cases. The slice builds and has its own tests (`swift test`). The full source is available on request.
 
-<!-- DEMO VIDEO -->
+https://github.com/user-attachments/assets/f7b35e53-810c-45c0-8be8-1cbb3176df96
 
 ![Pronoia answering a question during a meeting](docs/images/meeting-answer.jpg)
 
