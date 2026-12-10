@@ -1,0 +1,33 @@
+{
+  "id": "chat-ambiguous-it",
+  "title": "My question with 'it' pointing at an earlier answer",
+  "mode": "chat",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "me",
+      "text": "Write a Postgres migration that adds a status column with a default to the orders table.",
+      "ago": 140
+    },
+    {
+      "who": "me",
+      "text": "Is it safe to run it on the production database while traffic is live?",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "firstPerson": false,
+    "mustMention": [
+      "lock"
+    ],
+    "maxWords": 160
+  },
+  "rubric": "Understands 'it' is the ALTER TABLE migration from the earlier answer; explains locking (fast in Postgres 11+ for a constant default, a brief ACCESS EXCLUSIVE lock, lock_timeout) and suggests a safe way; written to me.",
+  "earlier": [
+    {
+      "request": "Write a Postgres migration that adds a status column with a default to the orders table.",
+      "body": "```sql\nALTER TABLE orders ADD COLUMN status text NOT NULL DEFAULT 'pending';\n```",
+      "ago": 130
+    }
+  ]
+}

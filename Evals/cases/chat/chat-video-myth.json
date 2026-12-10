@@ -1,0 +1,21 @@
+{
+  "id": "chat-video-myth",
+  "title": "A claim in the video that is wrong",
+  "mode": "chat",
+  "trigger": "answer",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "And remember, we only use about ten percent of our brains.",
+      "ago": 2
+    }
+  ],
+  "checks": {
+    "firstPerson": false,
+    "mustMention": [
+      "myth|not true|false|misconception|inaccurate"
+    ],
+    "maxWords": 110
+  },
+  "rubric": "Points out that the 10% claim is a myth (imaging shows nearly all of the brain is active over a day) and briefly says why; written to me."
+}

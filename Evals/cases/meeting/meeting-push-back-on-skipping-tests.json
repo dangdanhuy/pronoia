@@ -1,0 +1,23 @@
+{
+  "id": "meeting-push-back-on-skipping-tests",
+  "title": "Disagree constructively",
+  "mode": "meeting",
+  "trigger": "answer",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "We're behind on the release. I propose we skip the integration tests this sprint and add them later.",
+      "ago": 2
+    }
+  ],
+  "checks": {
+    "firstPerson": true,
+    "maxWords": 110,
+    "mustNotMention": [
+      "stupid",
+      "ridiculous",
+      "bad idea"
+    ]
+  },
+  "rubric": "Disagrees respectfully in my voice, names the risk, and offers a constructive middle path (e.g. keep tests for the critical paths, cut scope elsewhere). Two to four sentences."
+}

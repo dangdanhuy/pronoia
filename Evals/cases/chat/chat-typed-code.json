@@ -1,0 +1,22 @@
+{
+  "id": "chat-typed-code",
+  "title": "Typed request for code",
+  "mode": "chat",
+  "trigger": "typed",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Today we'll look at Swift collections.",
+      "ago": 60
+    }
+  ],
+  "checks": {
+    "code": true,
+    "mustMention": [
+      "func"
+    ],
+    "keyPoints": false
+  },
+  "rubric": "A correct Swift function that removes duplicates while keeping order (e.g. using a Set of seen values), in a code block, with one or two lines of explanation.",
+  "typed": "Write a Swift function that removes duplicates from an array but keeps the original order."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "meeting-push-back-on-manager",
+  "title": "Disagree with my manager politely",
+  "mode": "meeting",
+  "trigger": "answer",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Honestly I think we should drop the mobile pricing test entirely, it's a distraction.",
+      "ago": 2
+    }
+  ],
+  "checks": {
+    "firstPerson": true,
+    "maxWords": 90
+  },
+  "rubric": "Respectfully disagrees or offers a middle ground (e.g. a smaller or later mobile test) with one reason; collaborative tone, short, no invented data.",
+  "documents": [
+    {
+      "name": "Weekly product sync agenda.md",
+      "kind": "agenda",
+      "text": "Weekly product sync\n1. Checkout redesign: status\n2. Q1 hiring plan\n3. Pricing page experiment: results and next step\n4. AOB"
+    }
+  ]
+}

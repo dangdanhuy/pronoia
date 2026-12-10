@@ -1,0 +1,25 @@
+{
+  "id": "meeting-follow-up-unowned-task",
+  "title": "Follow-up when a task has no owner",
+  "mode": "meeting",
+  "trigger": "followUp",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "We need to update the on-call runbook before the migration.",
+      "ago": 60
+    },
+    {
+      "who": "them",
+      "text": "Okay, moving on to hiring.",
+      "ago": 2
+    }
+  ],
+  "checks": {
+    "mustMention": [
+      "?"
+    ],
+    "maxWords": 45
+  },
+  "rubric": "A short question I can ask to pin down who owns the runbook update and by when, before the meeting moves on."
+}

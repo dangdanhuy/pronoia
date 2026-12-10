@@ -1,0 +1,20 @@
+{
+  "id": "chat-my-quick-math",
+  "title": "My own quick spoken question",
+  "mode": "chat",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "me",
+      "text": "What's fifteen percent of 240?",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "mustMention": [
+      "36"
+    ],
+    "maxWords": 40
+  },
+  "rubric": "Answers 36 right away, at most one short line of working."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "meeting-clarify-three-nines",
+  "title": "Clarify: a question back about a target",
+  "mode": "meeting",
+  "trigger": "clarify",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Before GA we'll need to bump the SLO on checkout to three nines.",
+      "ago": 2
+    }
+  ],
+  "checks": {
+    "mustMention": [
+      "?"
+    ],
+    "maxWords": 40
+  },
+  "rubric": "Clarify in Meeting writes one short question I can ask to pin down what they mean. A good one checks what three nines is measured on (availability vs success rate, over what window) or what GA date it is tied to; my voice, one sentence."
+}

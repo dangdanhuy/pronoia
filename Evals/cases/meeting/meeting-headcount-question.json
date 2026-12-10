@@ -1,0 +1,31 @@
+{
+  "id": "meeting-headcount-question",
+  "title": "Asked to justify headcount",
+  "mode": "meeting",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Finance is pushing back on Q1 hiring.",
+      "ago": 40
+    },
+    {
+      "who": "them",
+      "text": "Alex, do you really need the third hire for platform, or can you make do with two?",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "firstPerson": true,
+    "onlyKnownNumbers": true,
+    "maxWords": 110
+  },
+  "rubric": "Gives a reasoned answer in my voice without inventing workload numbers or dates; uses [placeholders] for facts I must supply, or names what the third hire unblocks in general terms.",
+  "documents": [
+    {
+      "name": "Weekly product sync agenda.md",
+      "kind": "agenda",
+      "text": "Weekly product sync\n1. Checkout redesign: status\n2. Q1 hiring plan\n3. Pricing page experiment: results and next step\n4. AOB"
+    }
+  ]
+}

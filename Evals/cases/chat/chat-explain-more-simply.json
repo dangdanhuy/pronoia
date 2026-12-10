@@ -1,0 +1,30 @@
+{
+  "id": "chat-explain-more-simply",
+  "title": "Typed: explain that more simply",
+  "mode": "chat",
+  "trigger": "typed",
+  "conversation": [
+    {
+      "who": "me",
+      "text": "What's the difference between a pod and a container in Kubernetes?",
+      "ago": 90
+    }
+  ],
+  "checks": {
+    "firstPerson": false,
+    "mustMention": [
+      "pod",
+      "container"
+    ],
+    "maxWords": 120
+  },
+  "rubric": "Re-explains the earlier answer more simply, perhaps with an analogy; does not just repeat it; short.",
+  "typed": "Explain that more simply",
+  "earlier": [
+    {
+      "request": "What's the difference between a pod and a container in Kubernetes?",
+      "body": "A container is a single packaged process with its own filesystem. A pod is Kubernetes' smallest deployable unit: one or more containers that share a network namespace and storage volumes and are scheduled together on the same node.",
+      "ago": 80
+    }
+  ]
+}

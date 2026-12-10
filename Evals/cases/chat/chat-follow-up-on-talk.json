@@ -1,0 +1,25 @@
+{
+  "id": "chat-follow-up-on-talk",
+  "title": "Follow-up question to dig into a talk",
+  "mode": "chat",
+  "trigger": "followUp",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Cities are planting trees on the hottest streets first, because shade can lower street temperatures by several degrees.",
+      "ago": 20
+    },
+    {
+      "who": "them",
+      "text": "But the trees take years to grow, so some cities add shade sails in the meantime.",
+      "ago": 5
+    }
+  ],
+  "checks": {
+    "mustMention": [
+      "?"
+    ],
+    "maxWords": 45
+  },
+  "rubric": "One sharp question I could look into or ask next that builds on the talk (e.g. how they pick streets, cost compared with sails), not a generic one."
+}

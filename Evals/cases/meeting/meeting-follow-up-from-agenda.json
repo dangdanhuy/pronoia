@@ -1,0 +1,38 @@
+{
+  "id": "meeting-follow-up-from-agenda",
+  "title": "Raise the agenda item not covered yet",
+  "mode": "meeting",
+  "trigger": "followUp",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Okay, checkout redesign is on track.",
+      "ago": 900
+    },
+    {
+      "who": "them",
+      "text": "And for hiring, we wait for finance.",
+      "ago": 400
+    },
+    {
+      "who": "them",
+      "text": "Anything else before we wrap up?",
+      "ago": 5
+    }
+  ],
+  "checks": {
+    "firstPerson": true,
+    "maxWords": 50,
+    "mustMention": [
+      "pricing"
+    ]
+  },
+  "rubric": "Notices the agenda's pricing page experiment was not discussed and raises it in one sentence, in my voice.",
+  "documents": [
+    {
+      "name": "Weekly product sync agenda.md",
+      "kind": "agenda",
+      "text": "Weekly product sync\n1. Checkout redesign: status\n2. Q1 hiring plan\n3. Pricing page experiment: results and next step\n4. AOB"
+    }
+  ]
+}

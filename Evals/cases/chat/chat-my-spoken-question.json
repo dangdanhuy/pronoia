@@ -1,0 +1,26 @@
+{
+  "id": "chat-my-spoken-question",
+  "title": "My own spoken question, answered on its own",
+  "mode": "chat",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "...and that's how the operating system schedules work across the CPU cores.",
+      "ago": 20
+    },
+    {
+      "who": "me",
+      "text": "Wait, what is the actual difference between a process and a thread?",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "firstPerson": false,
+    "keyPoints": false,
+    "mustMention": [
+      "memory"
+    ]
+  },
+  "rubric": "Answers me directly: processes have separate memory, threads share their process's memory; cost of creation and switching; one example. Written to me, clear, short headings or bullets if useful."
+}

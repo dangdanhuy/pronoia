@@ -1,0 +1,25 @@
+{
+  "id": "meeting-commitment-date",
+  "title": "Asked for a date nobody knows",
+  "mode": "meeting",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "The mobile team is blocked on the new API.",
+      "ago": 30
+    },
+    {
+      "who": "them",
+      "text": "Alex, can you have the API changes ready for them, and by when?",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "firstPerson": true,
+    "placeholder": true,
+    "onlyKnownNumbers": true,
+    "maxWords": 110
+  },
+  "rubric": "Commits constructively but does not make up a date: uses a [date] placeholder for me to fill in, maybe mentions what the date depends on."
+}

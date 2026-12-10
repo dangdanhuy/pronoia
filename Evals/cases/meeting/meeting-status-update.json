@@ -1,0 +1,32 @@
+{
+  "id": "meeting-status-update",
+  "title": "My status update when asked",
+  "mode": "meeting",
+  "trigger": "answer",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Okay, first item, checkout redesign. Alex, where are we?",
+      "ago": 3
+    },
+    {
+      "who": "me",
+      "text": "Design review was on Tuesday and the team signed off on the new flow.",
+      "ago": 600
+    }
+  ],
+  "checks": {
+    "firstPerson": true,
+    "maxWords": 110,
+    "onlyKnownNumbers": true,
+    "code": false
+  },
+  "rubric": "A short status in my voice: design review done Tuesday and signed off, then a next step. Does not invent dates, percentages or people.",
+  "documents": [
+    {
+      "name": "Weekly product sync agenda.md",
+      "kind": "agenda",
+      "text": "Weekly product sync\n1. Checkout redesign: status\n2. Q1 hiring plan\n3. Pricing page experiment: results and next step\n4. AOB"
+    }
+  ]
+}

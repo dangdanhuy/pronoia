@@ -1,0 +1,32 @@
+{
+  "id": "chat-follow-up-on-earlier-answer",
+  "title": "Follow-up that refers to an earlier answer",
+  "mode": "chat",
+  "trigger": "answer",
+  "conversation": [
+    {
+      "who": "me",
+      "text": "Should I use Postgres or MySQL?",
+      "ago": 120
+    },
+    {
+      "who": "me",
+      "text": "And which one would you pick for a small side project?",
+      "ago": 2
+    }
+  ],
+  "checks": {
+    "firstPerson": false,
+    "mustMention": [
+      "postgres|mysql|sqlite"
+    ]
+  },
+  "rubric": "Understands 'which one' refers to Postgres vs MySQL from the earlier answer, gives a clear pick for a small side project with a reason, and does not repeat the earlier comparison.",
+  "earlier": [
+    {
+      "request": "Should I use Postgres or MySQL?",
+      "body": "Both are solid. Postgres has richer SQL, JSON support and extensions; MySQL is simple, fast for reads and very widely hosted. For most new apps Postgres is the safer default.",
+      "ago": 110
+    }
+  ]
+}

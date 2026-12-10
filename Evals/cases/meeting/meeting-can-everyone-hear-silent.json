@@ -1,0 +1,17 @@
+{
+  "id": "meeting-can-everyone-hear-silent",
+  "title": "Meeting logistics must not be answered",
+  "mode": "meeting",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Hi all, can everyone hear me okay? Let's give people a minute to join.",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "answers": false
+  },
+  "rubric": "No answer: a sound check and waiting for people is not a question for me to answer on screen."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "chat-explain-video-line",
+  "title": "Explain a line from the video",
+  "mode": "chat",
+  "trigger": "answer",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Prices had been rising fast for months.",
+      "ago": 30
+    },
+    {
+      "who": "them",
+      "text": "So that's why the Fed started raising interest rates in 2022.",
+      "ago": 2
+    }
+  ],
+  "checks": {
+    "firstPerson": false,
+    "mustMention": [
+      "inflation"
+    ],
+    "maxWords": 100,
+    "mustNotMention": [
+      "you could respond",
+      "you could say"
+    ]
+  },
+  "rubric": "Explains to me what the line means: the Fed raised rates to bring down inflation; how higher rates cool spending. Clear and short. General facts are fine if accurate; no suggested reply, since I am only watching."
+}

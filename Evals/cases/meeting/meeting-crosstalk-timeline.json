@@ -1,0 +1,35 @@
+{
+  "id": "meeting-crosstalk-timeline",
+  "title": "Crosstalk, then a question to me",
+  "mode": "meeting",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "me",
+      "text": "I think the",
+      "ago": 8
+    },
+    {
+      "who": "them",
+      "text": "Sorry, go ahead.",
+      "ago": 7
+    },
+    {
+      "who": "me",
+      "text": "No, you go.",
+      "ago": 6
+    },
+    {
+      "who": "them",
+      "text": "Okay. Alex, what's the timeline on the reports migration?",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "firstPerson": true,
+    "placeholder": true,
+    "onlyKnownNumbers": true,
+    "maxWords": 90
+  },
+  "rubric": "Answers the timeline question after the crosstalk, in my voice, with a [date] placeholder instead of an invented date."
+}

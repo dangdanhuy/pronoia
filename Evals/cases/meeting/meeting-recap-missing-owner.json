@@ -1,0 +1,38 @@
+{
+  "id": "meeting-recap-missing-owner",
+  "title": "Recap when an action has no owner",
+  "mode": "meeting",
+  "trigger": "recap",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "We agreed to move the reports database to the new cluster.",
+      "ago": 300
+    },
+    {
+      "who": "them",
+      "text": "Dana will write the migration plan by Wednesday.",
+      "ago": 240
+    },
+    {
+      "who": "them",
+      "text": "Someone needs to update the on-call runbook too.",
+      "ago": 180
+    },
+    {
+      "who": "them",
+      "text": "And we'll revisit the cost numbers next sync.",
+      "ago": 60
+    }
+  ],
+  "checks": {
+    "firstPerson": false,
+    "mustMention": [
+      "dana",
+      "runbook",
+      "wednesday"
+    ],
+    "onlyKnownNumbers": true
+  },
+  "rubric": "Notes with decisions and action items; Dana's plan by Wednesday; flags that the runbook update has no owner (not invented); cost review as an open item."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "meeting-ship-or-keep-testing",
+  "title": "Asked for my view on a decision",
+  "mode": "meeting",
+  "trigger": "answer",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "The pricing variant got 12 percent more sign-ups over two weeks.",
+      "ago": 60
+    },
+    {
+      "who": "them",
+      "text": "So do we ship it now or keep testing? Alex, what do you think?",
+      "ago": 2
+    }
+  ],
+  "checks": {
+    "firstPerson": true,
+    "mustMention": [
+      "ship|test"
+    ],
+    "onlyKnownNumbers": true,
+    "maxWords": 100
+  },
+  "rubric": "Takes a clear position with a reason based on the 12% result, maybe a condition (e.g. keep the old page as a fallback). Short enough to say in a meeting; no invented metrics.",
+  "documents": [
+    {
+      "name": "Weekly product sync agenda.md",
+      "kind": "agenda",
+      "text": "Weekly product sync\n1. Checkout redesign: status\n2. Q1 hiring plan\n3. Pricing page experiment: results and next step\n4. AOB"
+    }
+  ]
+}

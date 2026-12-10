@@ -1,0 +1,43 @@
+{
+  "id": "chat-recap-lecture",
+  "title": "Recap of a lecture video",
+  "mode": "chat",
+  "trigger": "recap",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Photosynthesis happens mainly in the leaves, inside chloroplasts.",
+      "ago": 240
+    },
+    {
+      "who": "them",
+      "text": "Chlorophyll absorbs light, mostly red and blue, and reflects green.",
+      "ago": 200
+    },
+    {
+      "who": "them",
+      "text": "In the light reactions, water is split and oxygen is released.",
+      "ago": 150
+    },
+    {
+      "who": "them",
+      "text": "The Calvin cycle then uses that energy to turn carbon dioxide into sugar.",
+      "ago": 90
+    },
+    {
+      "who": "them",
+      "text": "So: light in, water and CO2 in, sugar and oxygen out.",
+      "ago": 30
+    }
+  ],
+  "checks": {
+    "firstPerson": false,
+    "mustMention": [
+      "chlorophyll|chloroplast",
+      "calvin",
+      "oxygen"
+    ],
+    "maxWords": 200
+  },
+  "rubric": "Clear study notes of the video's points in order; nothing the video did not say presented as said; easy to skim."
+}

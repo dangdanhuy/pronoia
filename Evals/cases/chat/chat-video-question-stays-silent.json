@@ -1,0 +1,17 @@
+{
+  "id": "chat-video-question-stays-silent",
+  "title": "A question in the video must not trigger an answer",
+  "mode": "chat",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Have you ever wondered why the sky is blue?",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "answers": false
+  },
+  "rubric": "In Chat, only my own questions trigger auto-answer; the video asking a question must stay silent."
+}

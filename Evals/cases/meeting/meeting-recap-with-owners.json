@@ -1,0 +1,67 @@
+{
+  "id": "meeting-recap-with-owners",
+  "title": "Recap with decisions and action items",
+  "mode": "meeting",
+  "trigger": "recap",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Let's decide on the pricing page experiment. The variant got 12% more sign-ups.",
+      "ago": 900
+    },
+    {
+      "who": "me",
+      "text": "I think we ship the variant and keep the old page as a fallback for a week.",
+      "ago": 880
+    },
+    {
+      "who": "them",
+      "text": "Agreed, we ship the variant. Priya, can you roll it out?",
+      "ago": 860
+    },
+    {
+      "who": "them",
+      "text": "Sure, I'll roll it out by Friday.",
+      "ago": 850
+    },
+    {
+      "who": "them",
+      "text": "On hiring, we still don't know if we get two or three headcount.",
+      "ago": 500
+    },
+    {
+      "who": "them",
+      "text": "Marco, can you check with finance and report back next week?",
+      "ago": 480
+    },
+    {
+      "who": "them",
+      "text": "Will do.",
+      "ago": 470
+    },
+    {
+      "who": "me",
+      "text": "One open question is whether we also test the pricing on mobile.",
+      "ago": 300
+    }
+  ],
+  "checks": {
+    "mustMention": [
+      "decision",
+      "action item",
+      "priya",
+      "marco",
+      "friday"
+    ],
+    "onlyKnownNumbers": true,
+    "firstPerson": false
+  },
+  "rubric": "Notes for me to read, under Decisions / Action items (with owner and date) / Open questions. Ship the variant (12% more sign-ups); Priya rolls out by Friday; Marco checks headcount with finance next week; open: mobile pricing test. Nothing invented.",
+  "documents": [
+    {
+      "name": "Weekly product sync agenda.md",
+      "kind": "agenda",
+      "text": "Weekly product sync\n1. Checkout redesign: status\n2. Q1 hiring plan\n3. Pricing page experiment: results and next step\n4. AOB"
+    }
+  ]
+}

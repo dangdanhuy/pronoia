@@ -1,0 +1,15 @@
+{
+  "id": "chat-typed-translate",
+  "title": "Typed: translate a phrase",
+  "mode": "chat",
+  "trigger": "typed",
+  "conversation": [],
+  "checks": {
+    "mustMention": [
+      "tuần sau|tuần tới"
+    ],
+    "maxWords": 50
+  },
+  "rubric": "Gives a natural Vietnamese translation such as 'Hẹn gặp lại tuần sau', maybe one alternative; short.",
+  "typed": "How do I say 'see you next week' in Vietnamese?"
+}

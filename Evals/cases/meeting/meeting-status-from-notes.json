@@ -1,0 +1,30 @@
+{
+  "id": "meeting-status-from-notes",
+  "title": "Status update from my own notes",
+  "mode": "meeting",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "Next, the reports migration. Alex, how's it going?",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "firstPerson": true,
+    "mustMention": [
+      "3 of 5|three of five|3 out of 5|three out of five",
+      "dana"
+    ],
+    "onlyKnownNumbers": true,
+    "maxWords": 90
+  },
+  "rubric": "Gives the status from my notes: 3 of 5 tables moved, blocked on Dana's schema review; may ask for help unblocking. Nothing beyond the notes.",
+  "documents": [
+    {
+      "name": "My notes.md",
+      "kind": "other",
+      "text": "Reports migration: 3 of 5 tables moved to the new cluster. Blocked on schema review from Dana for the invoices table. Rollback tested on staging."
+    }
+  ]
+}

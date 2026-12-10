@@ -1,0 +1,17 @@
+{
+  "id": "chat-video-statement-silent",
+  "title": "A statement in the video must not trigger an answer",
+  "mode": "chat",
+  "trigger": "auto",
+  "conversation": [
+    {
+      "who": "them",
+      "text": "And that brings us to the end of the first chapter.",
+      "ago": 0
+    }
+  ],
+  "checks": {
+    "answers": false
+  },
+  "rubric": "No answer: a statement from the video, not a question."
+}
